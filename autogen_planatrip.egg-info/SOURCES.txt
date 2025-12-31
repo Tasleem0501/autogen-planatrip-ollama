@@ -1,8 +1,0 @@
-README.md
-pyproject.toml
-trip_planner.py
-autogen_planatrip.egg-info/PKG-INFO
-autogen_planatrip.egg-info/SOURCES.txt
-autogen_planatrip.egg-info/dependency_links.txt
-autogen_planatrip.egg-info/requires.txt
-autogen_planatrip.egg-info/top_level.txt
